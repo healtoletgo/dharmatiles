@@ -1,0 +1,3 @@
+# Selection affordances (imported 2026-12-13)
+
+Shawn's design for a world-anchored visual language of selection: points, lines, regions, volumes and objects, drawn in champagne gold, solid where visible and dotted where hidden, with move, rotate, knot and tangent handles. It is `phylomorph-selection-affordances.yaml` (the specification) and `phylomorph-selection-style-guide.png` (the look; a concept picture, not a measurement). Imported unchanged from Phylomorph, where Landfall builds it first (phylomorph `meta/design/landfall.md`, "Selection"). Here it is a reference for the editor (`docs/design/editor.html`); nothing in dharmatiles builds it yet.

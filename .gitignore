@@ -22,6 +22,7 @@ reference/*
 !reference/cliffs/
 !reference/grass/
 !reference/stone/
+!reference/form-language/
 
 # the page checker (web/preview, `npm install` there)
 node_modules
